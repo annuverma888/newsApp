@@ -1,0 +1,17 @@
+.card-title{
+    font-size: 13 px;
+    height: 100px;
+}
+
+.source{
+    display: flex;
+    justify-content: space-between;
+    border-top:5px solid grey;
+    border-bottom:5px solid grey;
+    margin: 10px;
+    padding-top: 10px;
+}
+
+.source p {
+    font-size: 12px;
+}
